@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manga Ero Tea — мир японских комиксов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ЭКРАН 1: Шапка + Hero -->
+    <header class="hero">
+        <nav class="navbar">
+            <div class="logo">Manga<span>EroTea</span></div>
+            <ul class="nav-links">
+                <li><a href="#about">О манге</a></li>
+                <li><a href="#popular">Популярное</a></li>
+                <li><a href="#genres">Жанры</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+        <div class="hero-content">
+            <h1>Manga Ero Tea</h1>
+            <p>Твой личный чай с японскими комиксами: приключения, драмы, фэнтези и легендарные тайтлы</p>
+            <a href="#popular" class="btn">Смотреть подборку</a>
+        </div>
+    </header>
+
+    <!-- ЭКРАН 2: О манге -->
+    <section id="about" class="section about">
+        <h2>Что такое манга?</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>Манга — это японские комиксы, которые читаются справа налево. Они охватывают всевозможные жанры и аудитории: от детских историй до серьёзной драмы.</p>
+                <p>В мире миллионы фанатов манги. Её читают в метро, дома, в кафе — везде, где есть свободная минута.</p>
+            </div>
+            <img src="images/vagbond.jpg" alt="Vagabond" class="about-img">
+        </div>
+    </section>
+
+    <!-- ЭКРАН 3: Популярные тайтлы (7 карточек) -->
+    <section id="popular" class="section popular">
+        <h2>Популярные тайтлы</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="images/onepiece.jpg" alt="One Piece">
+                <h3>One Piece</h3>
+                <p>Приключения пиратов в поисках сокровищ.</p>
+                <span class="rating">★ 9.8</span>
+            </div>
+            <div class="card">
+                <img src="images/attacktitan.jpg" alt="Attack on Titan">
+                <h3>Attack on Titan</h3>
+                <p>Борьба человечества с гигантами.</p>
+                <span class="rating">★ 9.5</span>
+            </div>
+            <div class="card">
+                <img src="images/naruto.jpg" alt="Naruto">
+                <h3>Naruto</h3>
+                <p>История юного ниндзя и его пути.</p>
+                <span class="rating">★ 9.3</span>
+            </div>
+            <div class="card">
+                <img src="images/bleach.jpg" alt="Bleach">
+                <h3>Bleach</h3>
+                <p>История синигами и защиты мира людей.</p>
+                <span class="rating">★ 9.2</span>
+            </div>
+            <div class="card">
+                <img src="images/vagbond.jpg" alt="Vagabond">
+                <h3>Vagabond</h3>
+                <p>Путь самурая Миямото Мусаси.</p>
+                <span class="rating">★ 9.8</span>
+            </div>
+            <div class="card">
+                <img src="images/punpun.jpg" alt="Punpun">
+                <h3>Oyasumi Punpun</h3>
+                <p>Глубокая история о взрослении.</p>
+                <span class="rating">★ 9.4</span>
+            </div>
+            <div class="card">
+                <img src="images/lastquerter.jpg" alt="Last Quarter">
+                <h3>Last Quarter</h3>
+                <p>Мистическая романтика и тайны прошлого.</p>
+                <span class="rating">★ 8.7</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЭКРАН 4: Жанры -->
+    <section id="genres" class="section genres">
+        <h2>Жанры манги</h2>
+        <div class="genres-list">
+            <div class="genre-item">Сёнэн</div>
+            <div class="genre-item">Сёдзё</div>
+            <div class="genre-item">Сэйнэн</div>
+            <div class="genre-item">Дзёсэй</div>
+            <div class="genre-item">Фэнтези</div>
+            <div class="genre-item">Романтика</div>
+            <div class="genre-item">Триллер</div>
+            <div class="genre-item">Комедия</div>
+        </div>
+    </section>
+
+    <!-- ЭКРАН 5: Цитата -->
+    <section class="section quote-banner">
+        <blockquote>
+            «Манга — это не просто картинки. Это истории, которые остаются с тобой навсегда.»
+        </blockquote>
+    </section>
+
+    <!-- ЭКРАН 6: Контакты / футер -->
+    <footer id="contact" class="footer">
+        <h2>Свяжись с нами</h2>
+        <p>Есть любимый тайтл? Расскажи о нём!</p>
+        <form class="contact-form">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Ваше сообщение" rows="4"></textarea>
+            <button type="submit" class="btn">Отправить</button>
+        </form>
+        <p class="copyright">© 2026 Manga Ero Tea. Учебный проект.</p>
+    </footer>
+
+</body>
+</html>

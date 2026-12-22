@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* ---------- НАВИГАЦИЯ И HERO ---------- */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                url('images/attacktitan.jpg') center/cover no-repeat;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span { color: #ff5e5e; }
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover { color: #ff5e5e; }
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 3.2rem;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 34px;
+    background: #ff5e5e;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background: #e04444;
+    transform: translateY(-2px);
+}
+
+/* ---------- ОБЩИЕ СЕКЦИИ ---------- */
+.section {
+    padding: 90px 40px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+/* ---------- О МАНГЕ ---------- */
+.about { background: #fafafa; }
+
+.about-grid {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.about-text p { margin-bottom: 15px; }
+
+.about-img {
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ---------- КАРТОЧКИ ---------- */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    overflow: hidden;
+    width: 240px;
+    transition: transform 0.3s;
+}
+
+.card:hover { transform: translateY(-8px); }
+
+.card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.card h3 { margin: 15px 0 8px; }
+
+.card p {
+    padding: 0 15px;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.rating {
+    display: block;
+    padding: 12px 0 18px;
+    color: #f5a623;
+    font-weight: bold;
+}
+
+/* ---------- ЖАНРЫ ---------- */
+.genres { background: #1e1e2f; color: #fff; }
+
+.genres-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.genre-item {
+    padding: 12px 28px;
+    background: #ff5e5e;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.genre-item:hover { transform: scale(1.08); }
+
+/* ---------- ЦИТАТА ---------- */
+.quote-banner {
+    background: linear-gradient(135deg, #ff5e5e, #7b2ff7);
+    color: #fff;
+    padding: 100px 20px;
+}
+
+.quote-banner blockquote {
+    font-size: 1.8rem;
+    font-style: italic;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* ---------- ФУТЕР ---------- */
+.footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 70px 20px 30px;
+}
+
+.footer h2 { margin-bottom: 10px; }
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 420px;
+    margin: 30px auto 40px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.copyright {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* ---------- АДАПТИВНОСТЬ ---------- */
+@media (max-width: 768px) {
+    .navbar { flex-direction: column; gap: 10px; padding: 15px; }
+    .nav-links { flex-wrap: wrap; justify-content: center; gap: 15px; }
+    .hero-content h1 { font-size: 2.2rem; }
+    .about-grid { flex-direction: column; }
+    .about-img { width: 100%; }
+    .quote-banner blockquote { font-size: 1.3rem; }
+}
