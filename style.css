@@ -10,11 +10,11 @@ body {
     line-height: 1.6;
 }
 
-/* ---------- НАВИГАЦИЯ И HERO ---------- */
+/* навигация и hero */
 .hero {
     min-height: 100vh;
     background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
-                url('images/attacktitan.jpg') center/cover no-repeat;
+                url('images/manga.jpg') center/cover no-repeat;
     color: #fff;
     display: flex;
     flex-direction: column;
@@ -89,7 +89,7 @@ body {
     transform: translateY(-2px);
 }
 
-/* ---------- ОБЩИЕ СЕКЦИИ ---------- */
+/* общие секции*/
 .section {
     padding: 90px 40px;
     text-align: center;
@@ -100,7 +100,7 @@ body {
     margin-bottom: 40px;
 }
 
-/* ---------- О МАНГЕ ---------- */
+/* о ианге */
 .about { background: #fafafa; }
 
 .about-grid {
@@ -120,7 +120,7 @@ body {
     box-shadow: 0 8px 20px rgba(0,0,0,0.15);
 }
 
-/* ---------- КАРТОЧКИ ---------- */
+/* карточки- */
 .cards {
     display: flex;
     justify-content: center;
@@ -160,7 +160,7 @@ body {
     font-weight: bold;
 }
 
-/* ---------- ЖАНРЫ ---------- */
+/*жанры */
 .genres { background: #1e1e2f; color: #fff; }
 
 .genres-list {
@@ -182,7 +182,7 @@ body {
 
 .genre-item:hover { transform: scale(1.08); }
 
-/* ---------- ЦИТАТА ---------- */
+/* цитата */
 .quote-banner {
     background: linear-gradient(135deg, #ff5e5e, #7b2ff7);
     color: #fff;
@@ -196,7 +196,7 @@ body {
     margin: 0 auto;
 }
 
-/* ---------- ФУТЕР ---------- */
+/* футер */
 .footer {
     background: #111;
     color: #fff;
@@ -228,7 +228,7 @@ body {
     font-size: 0.9rem;
 }
 
-/* ---------- АДАПТИВНОСТЬ ---------- */
+/*адапптивност  */
 @media (max-width: 768px) {
     .navbar { flex-direction: column; gap: 10px; padding: 15px; }
     .nav-links { flex-wrap: wrap; justify-content: center; gap: 15px; }
